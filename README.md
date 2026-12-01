@@ -1,5 +1,4 @@
 # Chemmixhub_pairwise
-# Chemmixhub_pairwise
 
 CheMixHubの薬物溶解度データを対象に、**PADRE（ペア差分回帰）とXGBoostを組み合わせて、薬物の対数溶解度 `LogS` を予測する**実験コードです。薬物・溶媒の表現方法、データ分割、学習ペアの作り方、予測時の参照サンプルの選び方を切り替えて評価できます。
 
